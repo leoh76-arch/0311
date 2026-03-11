@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "[새벽수산] 남해안 새꼬막, 대 (800g x 1개)",
+    "description": "최대혜택가 6,381원",
+    "price": 7800,
+    "original_price": 10000,
+    "discount": "22%",
+    "main_img": "img/special/seafood_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "두둠 대광어회(200g)",
+    "description": "최대혜택가 16,279원",
+    "price": 19900,
+    "original_price": 23900,
+    "discount": "16%",
+    "main_img": "img/special/seafood_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[생물] 통영 생굴 (중굴) ((300g x 1개))",
+    "description": "최대혜택가 4,908원",
+    "price": 6000,
+    "original_price": 12000,
+    "discount": "50%",
+    "main_img": "img/special/seafood_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "두둠 연어&광어회(200g)",
+    "description": "최대혜택가 15,461원",
+    "price": 18900,
+    "original_price": 20900,
+    "discount": "9%",
+    "main_img": "img/special/seafood_4.jpg"
+  }
+]

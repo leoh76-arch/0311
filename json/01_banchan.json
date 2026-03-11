@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "GAP 상추와 깻잎(130g/봉)",
+    "description": "최대혜택가 1,375원",
+    "price": 1680,
+    "original_price": 3300,
+    "discount": "49%",
+    "main_img": "img/special/special_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "국산 손질 민물 통장어(350g/천연소스 증정)",
+    "description": "최대혜택가 28,630원",
+    "price": 35000,
+    "original_price": 50000,
+    "discount": "30%",
+    "main_img": "img/special/special_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[금주특가] 고래사 순살가득 하안사각 어묵 (300g x 1개)",
+    "description": "최대혜택가 2,945원",
+    "price": 3600,
+    "original_price": 4500,
+    "discount": "20%",
+    "main_img": "img/special/special_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "국내산 노지 봄동 (500g X 1개)",
+    "description": "최대혜택가 2,741원",
+    "price": 3350,
+    "original_price": 4650,
+    "discount": "28%",
+    "main_img": "img/special/special_4.jpg"
+  }
+]

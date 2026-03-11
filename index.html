@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>오아시스마켓 클론 - 최종 통합 완성본</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="top-util">
+            <div class="container util-inner">
+                <div class="left">친구추천 | 고객센터 | <span class="event-btn">이벤트/기획전 ▶</span></div>
+                <div class="right">로그인 | 회원가입 | 자주구매 | 주문/배송조회</div>
+            </div>
+        </div>
+        <div class="container header-inner">
+            <div class="logo-area">
+                <h1 class="logo">OASIS <span class="sub-logo">우리아이 건강식</span></h1>
+            </div>
+            <div class="search-area">
+                <div class="search-bar"><input type="text" placeholder=""></div>
+            </div>
+            <div class="user-icons">👤 📍 🛒</div>
+        </div>
+        <nav class="gnb">
+            <div class="container gnb-inner">
+                <ul>
+                    <li class="all-cat">☰ 전체 카테고리</li>
+                    <li>오감동</li>
+                    <li>인기</li>
+                    <li class="green-text">입점특가</li>
+                    <li>신제품</li>
+                    <li>뷰티</li>
+                    <li>맛집그대로</li>
+                    <li>소상공인</li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="banner-slider">
+        <div class="slider-view">
+            <div id="banner-track"></div>
+        </div>
+        <button class="slide-btn prev" id="prevBtn">❮</button>
+        <button class="slide-btn next" id="nextBtn">❯</button>
+        <div class="slider-controls">
+            <button class="play-pause" id="pauseBtn">||</button>
+            <div class="page-num"><span id="current-page">1</span> / <span id="total-page">0</span></div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div id="category-grid" class="category-grid"></div>
+    </section>
+
+    <main class="container">
+        <section class="product-section">
+            <h3 class="section-title">한정수량 특가</h3>
+            <div id="special-deal" class="grid-4"></div>
+        </section>
+        <section class="product-section">
+            <h3 class="section-title">오늘의 특가</h3>
+            <div id="today-special" class="grid-4"></div>
+        </section>
+    </main>
+
+    <section class="mid-banner-wrapper">
+        <div class="container mid-slider-container">
+            <div class="mid-slider-view">
+                <div id="mid-banner-track"></div>
+            </div>
+            <div class="mid-pagination"><span id="mid-current">1</span> | <span id="mid-total">0</span></div>
+        </div>
+    </section>
+
+    <section class="container">
+        <section class="product-section">
+            <h3 class="section-title">맛있는 제철과일</h3>
+            <div id="seasonal-fruit" class="grid-4"></div>
+        </section>
+        <section class="product-section">
+            <h3 class="section-title">인기 반찬 맛보기</h3>
+            <div id="popular-banchan" class="grid-4"></div>
+        </section>
+        <section class="product-section">
+            <h3 class="section-title">바다향 가득 품은 수산물 ></h3>
+            <div id="seafood-list" class="grid-4"></div>
+        </section>
+        <section class="product-section">
+            <h3 class="section-title">싱싱한 제철 수산물 더보기 ></h3>
+            <div id="seafood-extra-list" class="grid-4"></div>
+        </section>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-nav">
+            <ul>
+                <li>소개</li>
+                <li>매장안내</li>
+                <li>약관 및 정책</li>
+                <li class="bold">개인정보 처리방침</li>
+                <li>고객센터</li>
+                <li>입점문의</li>
+                <li>광고제휴문의</li>
+                <li>인재채용</li>
+            </ul>
+        </div>
+        <div class="container footer-body">
+            <div class="footer-left">
+                <h4>(주)오아시스</h4>
+                <p>서울사무소 : 서울특별시 종로구 종로1길 50 케이트윈타워 A동 11층</p>
+                <p>상호:주식회사 오아시스 대표자:안준형 사업자등록번호:126-86-45211</p>
+                <p class="copyright">Copyright © OASIS Corp. All Rights Reserved.</p>
+            </div>
+            <div class="footer-right">
+                <h4 class="cs-num">고객센터 1577-0098</h4>
+                <p>평일 07:00 ~ 18:30 / 토,일요일 09:00 ~ 18:00</p>
+                <div class="isms-box">
+                    <span class="isms-logo">ISMS</span>
+                    <p>[인증범위] 오아시스 온라인 쇼핑몰 운영<br>[유효기간] 2023.08.02 ~ 2026.08.01</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

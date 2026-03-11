@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "BY오아시스", "description": "오아시스 단독 상품", "price": 0, "main_img": "img/category/cat_1.png" },
+  { "id": 2, "name": "오아시스반찬", "description": "매일 먹는 맛있는 반찬", "price": 0, "main_img": "img/category/cat_2.png" },
+  { "id": 3, "name": "농산", "description": "산지직송 신선 채소/과일", "price": 0, "main_img": "img/category/cat_3.png" },
+  { "id": 4, "name": "축산", "description": "믿고 먹는 무항생제 고기", "price": 0, "main_img": "img/category/cat_4.png" },
+  { "id": 5, "name": "수산", "description": "바다의 신선함을 그대로", "price": 0, "main_img": "img/category/cat_5.png" },
+  { "id": 6, "name": "간편식", "description": "데우기만 하면 완성", "price": 0, "main_img": "img/category/cat_6.png" },
+  { "id": 7, "name": "간식", "description": "아이들도 좋아하는 건강 간식", "price": 0, "main_img": "img/category/cat_7.png" },
+  { "id": 8, "name": "베이비|키즈", "description": "우리아이를 위한 안심 먹거리", "price": 0, "main_img": "img/category/cat_8.png" },
+  { "id": 9, "name": "유기농과채소", "description": "건강을 담은 유기농 주스", "price": 0, "main_img": "img/category/cat_9.png" },
+  { "id": 10, "name": "생활", "description": "꼭 필요한 생활용품", "price": 0, "main_img": "img/category/cat_10.png" }
+]

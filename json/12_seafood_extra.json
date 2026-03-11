@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "완도 활전복 (중, 5~7미) 420g내외",
+    "description": "최대혜택가 13,743원",
+    "price": 16800,
+    "original_price": 23000,
+    "discount": "26%",
+    "main_img": "img/special/seafood_5.jpg"
+  },
+  {
+    "id": 2,
+    "name": "국산 오징어(3~4미 550g)",
+    "description": "최대혜택가 13,661원",
+    "price": 16700,
+    "original_price": 19800,
+    "discount": "15%",
+    "main_img": "img/special/seafood_6.jpg"
+  },
+  {
+    "id": 3,
+    "name": "국산 고등어(특 *2미 650g)",
+    "description": "최대혜택가 7,117원",
+    "price": 8700,
+    "original_price": 12400,
+    "discount": "29%",
+    "main_img": "img/special/seafood_7.jpg"
+  },
+  {
+    "id": 4,
+    "name": "국산 손질오징어 1미 (190g 이상)",
+    "description": "최대혜택가 5,710원",
+    "price": 6980,
+    "original_price": 8500,
+    "discount": "17%",
+    "main_img": "img/special/seafood_8.jpg"
+  }
+]

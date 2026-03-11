@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "[특가]꿀고랭지한입꿀사과(5~6입) (1kg내외 X 1팩)",
+    "description": "최대혜택가 9,489원",
+    "price": 11600,
+    "original_price": 15800,
+    "discount": "26%",
+    "main_img": "img/special/fruit_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "GAP *희여골못난이사과(부사) (1.5kg * 1개)",
+    "description": "최대혜택가 10,798원",
+    "price": 13200,
+    "original_price": 16500,
+    "discount": "20%",
+    "main_img": "img/special/fruit_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "달달 망고향 허니마토 (500g * 1개)",
+    "description": "최대혜택가 5,097원",
+    "price": 6230,
+    "original_price": 11000,
+    "discount": "43%",
+    "main_img": "img/special/fruit_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "무농약 4℃ 설향 딸기 (특 500g X 1개)",
+    "description": "최대혜택가 8,589원",
+    "price": 10500,
+    "original_price": 15000,
+    "discount": "30%",
+    "main_img": "img/special/fruit_4.jpg"
+  }
+]

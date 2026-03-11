@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "대만 햄치즈 샌드위치 (75g x 1개)",
+    "description": "최대혜택가 1,473원",
+    "price": 1800,
+    "original_price": 3000,
+    "discount": "40%",
+    "main_img": "img/special/product_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "쌈싸먹는 곱창김 (7.2g x 1봉)",
+    "description": "최대혜택가 1,391원",
+    "price": 1700,
+    "original_price": 2500,
+    "discount": "32%",
+    "main_img": "img/special/product_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[맛보장]황금콩밭 청국장 찌개 (500g x 1개)",
+    "description": "최대혜택가 6,217원",
+    "price": 7600,
+    "original_price": 12000,
+    "discount": "37%",
+    "main_img": "img/special/product_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "스위티오 파인애플 조각(400g)",
+    "description": "최대혜택가 4,074원",
+    "price": 4980,
+    "original_price": 8700,
+    "discount": "43%",
+    "main_img": "img/special/product_4.jpg"
+  }
+]

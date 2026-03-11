@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "엄마표 참치김치찌개(700g 내외/2인분)",
+    "description": "최대혜택가 7,199원",
+    "price": 8800,
+    "original_price": 13500,
+    "discount": "34%",
+    "main_img": "img/special/banchan_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "정직한 오징어 어묵 (210g x 1개)",
+    "description": "최대혜택가 3,109원",
+    "price": 3800,
+    "original_price": 5000,
+    "discount": "24%",
+    "main_img": "img/special/banchan_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[신상품] 오아시스 모둠나물 3종(100% 국내산 나물, 참기름, 깨소금)-300g",
+    "description": "최대혜택가 10,225원",
+    "price": 12500,
+    "original_price": 16500,
+    "discount": "24%",
+    "main_img": "img/special/banchan_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "궁중비법 서울식 백김치(1.5kg)",
+    "description": "최대혜택가 8,589원",
+    "price": 10500,
+    "original_price": 12500,
+    "discount": "16%",
+    "main_img": "img/special/banchan_4.jpg"
+  }
+]

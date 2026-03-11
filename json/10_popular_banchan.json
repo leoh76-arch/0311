@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "콩자반(120g)",
+    "description": "최대혜택가 3,232원",
+    "price": 3950,
+    "original_price": 4800,
+    "discount": "17%",
+    "main_img": "img/special/side_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "메추리알 간장조림(230g)",
+    "description": "최대혜택가 4,827원",
+    "price": 5900,
+    "original_price": 7500,
+    "discount": "21%",
+    "main_img": "img/special/side_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "무항한돈 담백한 후랑크바 ((90g*2입) x 1개)",
+    "description": "최대혜택가 2,700원",
+    "price": 3300,
+    "original_price": 4800,
+    "discount": "31%",
+    "main_img": "img/special/side_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "엄마표 부대찌개 (700g내외/2인분)",
+    "description": "최대혜택가 8,344원",
+    "price": 10200,
+    "original_price": 14500,
+    "discount": "29%",
+    "main_img": "img/special/side_4.jpg"
+  }
+]

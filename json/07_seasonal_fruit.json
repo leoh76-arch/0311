@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "GAP 국내산 점보 골드키위 ((940g내외 X 1팩))",
+    "description": "최대혜택가 9,653원",
+    "price": 11800,
+    "original_price": 16800,
+    "discount": "29%",
+    "main_img": "img/special/fruit_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "저탄소 부사사과, 5-6입 (1kg x 1개)",
+    "description": "최대혜택가 12,270원",
+    "price": 15000,
+    "original_price": 18000,
+    "discount": "16%",
+    "main_img": "img/special/fruit_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "무농약 설향딸기, 한단 (500g x 1개)",
+    "description": "최대혜택가 8,099원",
+    "price": 9900,
+    "original_price": 13000,
+    "discount": "23%",
+    "main_img": "img/special/fruit_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "GAP 부사사과, 5-7입 (1.3kg x 1개)",
+    "description": "최대혜택가 12,189원",
+    "price": 14900,
+    "original_price": 19900,
+    "discount": "25%",
+    "main_img": "img/special/fruit_4.jpg"
+  }
+]
